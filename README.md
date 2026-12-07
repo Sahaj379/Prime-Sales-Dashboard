@@ -55,7 +55,13 @@ Run with `npm test` (vitest 3 + jsdom + Testing Library, real React render, fetc
 | 8 Console | Pass (jsdom) | No console errors or warnings during load, search, sort, filter, pagination, error/retry |
 | 9 Build | Partial | `npm run build` passed; deployed URL checks **not performed** |
 
-**Not performed (no browser or deploy access in my environment):** TEST 7 (visual check at 390/768/1440px and intermediate widths, real keyboard focus) and the real-browser half of TEST 8; deployed-URL checks in TEST 9. Responsive CSS is implemented but unverified visually. Please check these in Chrome before submitting and record the browser and widths here.
+**Manual browser checks (performed by the developer in Chrome on Windows):**
+
+- **TEST 1 (initial load):** Pass on localhost and on the live URL. 240 orders, 10 rows on page 1, "Page 1 of 24", cards show ₹6,11,679 / 240 / ₹3,823 / 22.
+- **TEST 7 (responsive):** Pass at 390, 768 and 1440 px. Cards wrap fluidly, there is no page-level horizontal scroll, the table scrolls only inside its own region, and the keyboard focus outline is visible when tabbing.
+- **TEST 8 (console):** Pass. No errors or warnings in the browser console during initial load, sorting, filtering, pagination and after reloading the deployed URL.
+- **TEST 9 (build and deployment):** Pass. `npm run build` succeeds and the Vercel deployment opens without login. Search, Amount sort (both ways), card clicks and pagination were repeated on the live URL.
+- **Fixes made during testing:** None.
 
 ## Limitations
 Client-side only, single JSON dataset; ID search only; no URL-synced state; no column-visibility controls.
