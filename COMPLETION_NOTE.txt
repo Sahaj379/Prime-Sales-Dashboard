@@ -1,0 +1,6 @@
+GitHub repository: <ADD URL>
+Live deployment:   <ADD URL>
+
+Summary: React/Vite dashboard with four interactive metric cards (Paid revenue, Total orders,
+Average paid order, Refunded orders), sortable/searchable/filterable/paginated transaction table,
+loading/error/empty states, responsive layout. See README.md for structure and actual test results.
