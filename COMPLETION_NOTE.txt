@@ -1,5 +1,5 @@
-GitHub repository: <ADD URL>
-Live deployment:   <ADD URL>
+GitHub repository: <https://github.com/Sahaj379/Prime-Sales-Dashboard.git>
+Live deployment:   <URL>
 
 Summary: React/Vite dashboard with four interactive metric cards (Paid revenue, Total orders,
 Average paid order, Refunded orders), sortable/searchable/filterable/paginated transaction table,
